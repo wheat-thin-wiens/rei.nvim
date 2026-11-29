@@ -20,6 +20,7 @@ M.defaults = {
   cyan           = "#9DBCD0",
   white          = "#DAD0E9",
 
+  bg_light       = "#232c38",
   bright_black   = "#7C90B8",
   bright_red     = "#D9B0C0",
   bright_green   = "#98B1B2",
