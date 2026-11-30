@@ -9,7 +9,6 @@ M.defaults = {
   subtext3       = "#717171",
   subtext4       = "#5F5F5F",
 
-  bg_dark        = "#0C131D", -- #101B29
   black          = "#556173",
   red            = "#A87692",
   green          = "#809FA1",
@@ -31,6 +30,7 @@ M.defaults = {
   bright_cyan    = "#A5C1D4",
   bright_white   = "#DDD4EB",
 
+  bg_dark        = "#0C131D", -- #101B29
   dark_black     = "#444E5C",
   dark_red       = "#2D2027",
   dark_green     = "#364344",
