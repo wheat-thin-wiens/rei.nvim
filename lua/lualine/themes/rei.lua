@@ -1,7 +1,8 @@
+local M = {}
 local p = require("rei.palette").defaults
 local transparency = require("rei.utils").transparency_enabled()
 
-return {
+M.default = {
   normal = {
     a = { fg = p.bg, bg = p.red, gui = "bold" },
     b = { fg = p.fg, bg = transparency or p.bg },
@@ -17,3 +18,14 @@ return {
     c = { fg = p.grey4, bg = transparency or p.bg_dark },
   },
 }
+
+M.rei2 = {
+  normal = {},
+  insert = {},
+  command = {},
+  visual = {},
+  replace = {},
+  inactive = {}
+}
+
+return M.default
